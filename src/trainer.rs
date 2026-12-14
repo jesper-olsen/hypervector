@@ -74,7 +74,7 @@ pub struct PrototypeModel<T: HyperVector, const N: usize> {
 
 impl<T: HyperVector, const N: usize> PrototypeModel<T, N> {
     pub fn scores(&self, h: &T) -> [f32; N] {
-        std::array::from_fn(|i| self.prototypes[i].distance(&h))
+        std::array::from_fn(|i| self.prototypes[i].distance(h))
     }
 }
 

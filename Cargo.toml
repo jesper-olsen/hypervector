@@ -9,6 +9,7 @@ glob = "0.3.2"
 quaternion-rs = {git = "https://github.com/jesper-olsen/quaternion-rs" }
 mersenne-twister-rs = {git = "https://github.com/jesper-olsen/mersenne-twister-rs"}
 mnist = { git = "https://github.com/jesper-olsen/mnist-rs.git" }
+pcanet = { git = "https://github.com/jesper-olsen/pcanet.git" }
 fwht = {git = "https://github.com/jesper-olsen/fwht"}
 num-complex = "0.4.6"
 rustfft = "6.4.0"
